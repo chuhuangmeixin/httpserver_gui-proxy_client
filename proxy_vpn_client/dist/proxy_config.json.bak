@@ -1,0 +1,57 @@
+{
+  "current_profile": "默认",
+  "profiles": {
+    "默认": {
+      "proxy_type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "username": "1",
+      "password": "1",
+      "test_url": "www.baidu.com",
+      "timeout": 10
+    }
+  },
+  "settings": {
+    "auto_test": true,
+    "show_password": false,
+    "theme": "default"
+  },
+  "history": [
+    {
+      "time": "2026-07-02 18:03:53",
+      "type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "success": true,
+      "message": "连接成功",
+      "response_time": 57.53
+    },
+    {
+      "time": "2026-07-02 18:02:59",
+      "type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "success": false,
+      "message": "连接超时",
+      "response_time": 10011.53
+    },
+    {
+      "time": "2026-07-02 18:02:37",
+      "type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "success": true,
+      "message": "连接成功",
+      "response_time": 27.5
+    },
+    {
+      "time": "2026-07-02 18:02:05",
+      "type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "success": true,
+      "message": "连接成功",
+      "response_time": 32.5
+    }
+  ]
+}

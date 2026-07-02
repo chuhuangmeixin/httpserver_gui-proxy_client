@@ -1,0 +1,32 @@
+{
+  "server_domain": "proxy.example.com",
+  "listen_address": "0.0.0.0",
+  "enable_http_proxy": true,
+  "http_proxy_port": 8080,
+  "enable_socks_proxy": true,
+  "socks_proxy_port": 1080,
+  "proxy_auth_required": true,
+  "ike_port": 500,
+  "natt_port": 4500,
+  "virtual_ip_pool": "10.10.10.0/24",
+  "dns_servers": [
+    "8.8.8.8",
+    "8.8.4.4"
+  ],
+  "enable_proxy": false,
+  "proxy_address": "",
+  "proxy_port": 8080,
+  "enable_ip_restriction": false,
+  "ip_restriction_mode": "whitelist",
+  "internal_subnets": [
+    "192.168.1.0/24"
+  ],
+  "enable_nat": true,
+  "ike_encryption": "aes256-sha256-modp2048",
+  "esp_encryption": "aes256-sha256-modp2048",
+  "cert_file": "",
+  "key_file": "",
+  "ca_cert_file": "",
+  "auto_start": false,
+  "server_mode": "proxy"
+}

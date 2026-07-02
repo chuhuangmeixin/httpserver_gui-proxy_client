@@ -1,0 +1,20 @@
+{
+  "current_profile": "默认",
+  "profiles": {
+    "默认": {
+      "proxy_type": "HTTP",
+      "host": "127.0.0.1",
+      "port": 8080,
+      "username": "",
+      "password": "",
+      "test_url": "www.baidu.com",
+      "timeout": 10
+    }
+  },
+  "settings": {
+    "auto_test": true,
+    "show_password": false,
+    "theme": "default"
+  },
+  "history": []
+}

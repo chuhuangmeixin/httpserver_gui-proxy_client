@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "username": "testuser",
+      "password": "test123",
+      "description": "测试用户",
+      "enabled": true,
+      "created_at": "2026-07-02 13:21:26",
+      "last_login": "",
+      "total_connections": 0
+    }
+  ]
+}

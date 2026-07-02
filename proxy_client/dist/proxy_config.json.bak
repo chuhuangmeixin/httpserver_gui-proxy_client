@@ -1,0 +1,39 @@
+{
+  "current_profile": "默认",
+  "profiles": {
+    "默认": {
+      "proxy_type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "username": "1",
+      "password": "1",
+      "test_url": "www.baidu.com",
+      "timeout": 10
+    }
+  },
+  "settings": {
+    "auto_test": true,
+    "show_password": false,
+    "theme": "default"
+  },
+  "history": [
+    {
+      "time": "2026-07-02 13:44:20",
+      "type": "SOCKS5",
+      "host": "127.0.0.1",
+      "port": 1080,
+      "success": true,
+      "message": "连接成功",
+      "response_time": 38.97
+    },
+    {
+      "time": "2026-07-02 13:43:59",
+      "type": "HTTP",
+      "host": "127.0.0.1",
+      "port": 8080,
+      "success": false,
+      "message": "连接被拒绝：代理服务器端口未开放",
+      "response_time": 0
+    }
+  ]
+}
